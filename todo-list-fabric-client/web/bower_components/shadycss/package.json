@@ -16,7 +16,7 @@
     "url": "https://github.com/webcomponents/shadycss/issues"
   },
   "scripts": {
-    "build": "gulp",
+    "build": "node init && gulp",
     "lint": "eslint src test entrypoints",
     "test": "npm run lint && gulp test-modules && wct"
   },
